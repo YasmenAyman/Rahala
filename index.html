@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RideGo — Move Around the City with Confidence</title>
+
+<!-- Bootstrap 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap" rel="stylesheet">
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <div class="container">
+    <nav class="navbar navbar-expand-lg">
+      <a class="navbar-brand" href="#home">
+        <img src="images/logo.png" alt="Logo" class="brand-logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-center" id="mainNav">
+        <ul class="navbar-nav main-nav gap-lg-3 gap-2 mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#how-it-works">How It Works</a></li>
+          <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="index_ar.html">عربي</a></li>
+        </ul>
+      </div>
+      <div class="d-none d-lg-flex align-items-center gap-2 header-cta">
+        <a href="#download" class="btn btn-gold-pill">Download App</a>
+        <a href="#download" class="btn btn-circle-dark"><i class="bi bi-arrow-up-right"></i></a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero-section" id="home">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-7 reveal-left">
+        <h1 class="hero-title">Move Around the City with Confidence</h1>
+        <p class="hero-text">Book rides instantly, track your driver in real time, and enjoy safe, reliable transportation wherever your journey takes you.</p>
+        <div class="d-flex flex-wrap align-items-center gap-2 mt-5">
+          <a href="#download" class="btn-circle-gold"><i class="bi bi-arrow-up-right"></i></a>
+          <a href="#download" class="btn btn-gold-pill">Download App</a>
+          <a href="#driver" class="btn btn-outline-pill">Become A Driver</a>
+        </div>
+      </div>
+
+      <div class="col-lg-5">
+        <div class="hero-phones">
+          <img src="images/hero_img.png">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== STEPS SECTION ===================== -->
+<section class="steps-section" id="how-it-works">
+  <div class="container">
+
+    <!-- Heading -->
+    <div class="text-center mb-0 reveal">
+      <h2 class="steps-heading">
+        Getting a Ride Has Never<br>Been Easier
+        <img
+          src="images/title_shape.svg"
+          alt=""
+          class="steps-heading-underline"
+          aria-hidden="true"
+        />
+      </h2>
+
+      <!-- Ripple arrow badge -->
+      <div class="d-flex justify-content-center">
+        <div class="steps-arrow-badge">
+          <a href="#"><i class="bi bi-arrow-down-right"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Steps row -->
+    <div class="steps-row row">
+
+      <!-- Step 1 -->
+      <div class="step-col col-md-4 reveal reveal-d1">
+        <span class="step-bg-number">01</span>
+        <img
+          src="images/icon_1.svg"
+          alt="Set Your Pickup & Destination icon"
+          class="step-icon-img"
+        />
+        <h3 class="step-title">Set Your Pickup &amp; Destination</h3>
+        <p class="step-text">
+          Enter your pickup location and where you want to go. Our smart system instantly
+          finds the best route and available ride options near you.
+        </p>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="step-col col-md-4 reveal reveal-d2">
+        <span class="step-bg-number">02</span>
+        <img
+          src="images/icon_2.svg"
+          alt="Get Matched with a Driver icon"
+          class="step-icon-img"
+        />
+        <h3 class="step-title">Get Matched with a Driver</h3>
+        <p class="step-text">
+          Choose your preferred ride and get connected with a nearby driver in seconds.
+          View driver details, estimated arrival time, and trip information before your
+          journey begins.
+        </p>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="step-col col-md-4 reveal reveal-d3">
+        <span class="step-bg-number">03</span>
+        <img
+          src="images/icon_3.svg"
+          alt="Track & Enjoy Your Ride icon"
+          class="step-icon-img"
+        />
+        <h3 class="step-title">Track &amp; Enjoy Your Ride</h3>
+        <p class="step-text">
+          Follow your driver's location in real time, stay updated throughout the trip,
+          and arrive safely at your destination. Rate your experience and access your
+          trip history anytime.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURES ============ -->
+<section class="features-section" id="features">
+  <div class="container">
+    <div class="text-center mb-5 mb-lg-5 reveal">
+      <h2 class="section-title">Powerful Features for Every Journey
+        <img
+        src="images/title_shape.svg"
+        alt=""
+        class="steps-heading-underline"
+        aria-hidden="true"
+      /></h2>
+      <p class="section-subtext">From instant ride booking to real-time tracking and secure payments, everything
+        you need for a smooth and reliable transportation experience.</p>
+    </div>
+
+    <!-- Feature 01 -->
+    <div class="row align-items-center feature-row mb-5">
+      <div class="col-lg-6 reveal-left">
+        <span class="feature-number">01</span>
+        <h3 class="feature-title">Smart Ride Booking</h3>
+        <p class="feature-text">Book your ride in just a few taps and get matched with a nearby driver instantly. Choose your destination, view fare estimates, and enjoy a seamless booking experience from start to finish.</p>
+        <ul class="feature-checklist">
+          <li><i class="bi bi-check-lg"></i> Instant ride requests</li>
+          <li><i class="bi bi-check-lg"></i> Accurate fare estimates</li>
+          <li><i class="bi bi-check-lg"></i> Multiple ride options</li>
+        </ul>
+      </div>
+      <div class="col-lg-6 reveal-right">
+        <div class="feature-img-wrap">
+          <img src="images/FEATURES-1.png" alt="Smart Ride Booking" class="feature-img">
+        </div>
+      </div>
+    </div>
+
+    <!-- Feature 02 -->
+    <div class="row align-items-center feature-row mb-5">
+      <div class="col-lg-6 order-lg-1 reveal-left">
+        <div class="feature-img-wrap">
+          <img src="images/FEATURES-2.png" alt="Real-Time Ride Tracking" class="feature-img feature-img-tall">
+        </div>
+      </div>
+      <div class="col-lg-6 order-lg-2 reveal-right">
+        <span class="feature-number">02</span>
+        <h3 class="feature-title">Real-Time Ride Tracking</h3>
+        <p class="feature-text">Stay informed throughout your journey with live GPS tracking. Monitor your driver's location, estimated arrival time, and trip progress directly from the app.</p>
+        <ul class="feature-checklist">
+          <li><i class="bi bi-check-lg"></i> Live driver location</li>
+          <li><i class="bi bi-check-lg"></i> ETA updates in real time</li>
+          <li><i class="bi bi-check-lg"></i> Route tracking and navigation</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Feature 03 -->
+    <div class="row align-items-center feature-row">
+      <div class="col-lg-6 reveal-left">
+        <span class="feature-number">03</span>
+        <h3 class="feature-title">Safe &amp; Secure Payments</h3>
+        <p class="feature-text">Enjoy a hassle-free payment experience with secure transactions and multiple payment methods. All payments are processed safely and transparently.</p>
+        <ul class="feature-checklist">
+          <li><i class="bi bi-check-lg"></i> Secure payment gateway</li>
+          <li><i class="bi bi-check-lg"></i> Multiple payment methods</li>
+          <li><i class="bi bi-check-lg"></i> Digital receipts for every trip</li>
+        </ul>
+      </div>
+      <div class="col-lg-6 reveal-right">
+        <div class="feature-img-wrap">
+          <img src="images/FEATURES-3.png" alt="Safe & Secure Payments" class="feature-img">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TESTIMONIALS SECTION ===================== -->
+<section class="testimonials-section" id="testimonials">
+  <div class="container text-center reveal">
+    <h2 class="section-title">What Our Users Are Saying<img src="images/title_shape.svg" alt="" class="steps-heading-underline" aria-hidden="true"></h2>
+    <p class="section-subtext">
+      Discover why thousands of riders and drivers trust our platform for safe, reliable, and convenient transportation every day.
+    </p>
+  </div>
+
+  <!-- MARQUEE WRAPPER: 2 rows moving opposite directions -->
+  <div class="marquee-wrapper">
+
+    <!-- ROW 1: scrolls LEFT -->
+    <div class="marquee-row-1">
+      <div class="marquee-track" id="marquee-track-1">
+
+        <!-- Card 1 -->
+        <div class="marquee-card">
+          <div class="marquee-stars">★★★★★</div>
+          <p class="marquee-text">The ride was smooth and the driver arrived in under 3 minutes. Best taxi app I've used in the city — clean, fast, and reliable every single time.</p>
+          <div class="marquee-head">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sara K." class="marquee-avatar">
+            <div>
+              <div class="marquee-name">Sara K.</div>
+              <div class="marquee-role">Daily Commuter</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="marquee-card">
+          <div class="marquee-stars">★★★★★</div>
+          <p class="marquee-text">I love how transparent the pricing is — no surprises at the end of the trip. The estimated fare matches exactly what I pay. Absolutely trustworthy.</p>
+          <div class="marquee-head">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Ahmed T." class="marquee-avatar">
+            <div>
+              <div class="marquee-name">Ahmed T.</div>
+              <div class="marquee-role">Business Traveler</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="marquee-card">
+          <div class="marquee-stars">★★★★☆</div>
+          <p class="marquee-text">Switched from a competitor and haven't looked back. The app is beautifully designed and the driver tracking in real-time gives me so much peace of mind.</p>
+          <div class="marquee-head">
+            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Mila R." class="marquee-avatar">
+            <div>
+              <div class="marquee-name">Mila R.</div>
+              <div class="marquee-role">Frequent Rider</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="marquee-card">
+          <div class="marquee-stars">★★★★★</div>
+          <p class="marquee-text">As a driver, earnings are consistent and the app never crashes mid-trip. Customer support actually responds fast. I recommend it to every driver I know.</p>
+          <div class="marquee-head">
+            <img src="https://randomuser.me/api/portraits/men/55.jpg" alt="Omar B." class="marquee-avatar">
+            <div>
+              <div class="marquee-name">Omar B.</div>
+              <div class="marquee-role">Platform Driver · 2 yrs</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="marquee-card">
+          <div class="marquee-stars">★★★★★</div>
+          <p class="marquee-text">Booking a ride for my elderly mother has never been easier. She calls me when she arrives safely, and the driver is always courteous. Wonderful service.</p>
+          <div class="marquee-head">
+            <img src="https://randomuser.me/api/portraits/women/17.jpg" alt="Nadia S." class="marquee-avatar">
+            <div>
+              <div class="marquee-name">Nadia S.</div>
+              <div class="marquee-role">Family Plan User</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="marquee-card">
+          <div class="marquee-stars">★★★★★</div>
+          <p class="marquee-text">The in-app payment is seamless — I link my card once and never think about it again. Receipts land in my email instantly. Perfect for expense reports.</p>
+          <div class="marquee-head">
+            <img src="https://randomuser.me/api/portraits/men/12.jpg" alt="Karim L." class="marquee-avatar">
+            <div>
+              <div class="marquee-name">Karim L.</div>
+              <div class="marquee-role">Finance Manager</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Duplicates for seamless loop -->
+        <div class="marquee-card">
+          <div class="marquee-stars">★★★★★</div>
+          <p class="marquee-text">The ride was smooth and the driver arrived in under 3 minutes. Best taxi app I've used in the city — clean, fast, and reliable every single time.</p>
+          <div class="marquee-head">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sara K." class="marquee-avatar">
+            <div>
+              <div class="marquee-name">Sara K.</div>
+              <div class="marquee-role">Daily Commuter</div>
+            </div>
+          </div>
+        </div>
+        <div class="marquee-card">
+          <div class="marquee-stars">★★★★★</div>
+          <p class="marquee-text">I love how transparent the pricing is — no surprises at the end of the trip. The estimated fare matches exactly what I pay. Absolutely trustworthy.</p>
+          <div class="marquee-head">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Ahmed T." class="marquee-avatar">
+            <div>
+              <div class="marquee-name">Ahmed T.</div>
+              <div class="marquee-role">Business Traveler</div>
+            </div>
+          </div>
+        </div>
+        <div class="marquee-card">
+          <div class="marquee-stars">★★★★☆</div>
+          <p class="marquee-text">Switched from a competitor and haven't looked back. The app is beautifully designed and the driver tracking in real-time gives me so much peace of mind.</p>
+          <div class="marquee-head">
+            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Mila R." class="marquee-avatar">
+            <div>
+              <div class="marquee-name">Mila R.</div>
+              <div class="marquee-role">Frequent Rider</div>
+            </div>
+          </div>
+        </div>
+        <div class="marquee-card">
+          <div class="marquee-stars">★★★★★</div>
+          <p class="marquee-text">As a driver, earnings are consistent and the app never crashes mid-trip. Customer support actually responds fast. I recommend it to every driver I know.</p>
+          <div class="marquee-head">
+            <img src="https://randomuser.me/api/portraits/men/55.jpg" alt="Omar B." class="marquee-avatar">
+            <div>
+              <div class="marquee-name">Omar B.</div>
+              <div class="marquee-role">Platform Driver · 2 yrs</div>
+            </div>
+          </div>
+        </div>
+        <div class="marquee-card">
+          <div class="marquee-stars">★★★★★</div>
+          <p class="marquee-text">Booking a ride for my elderly mother has never been easier. She calls me when she arrives safely, and the driver is always courteous. Wonderful service.</p>
+          <div class="marquee-head">
+            <img src="https://randomuser.me/api/portraits/women/17.jpg" alt="Nadia S." class="marquee-avatar">
+            <div>
+              <div class="marquee-name">Nadia S.</div>
+              <div class="marquee-role">Family Plan User</div>
+            </div>
+          </div>
+        </div>
+        <div class="marquee-card">
+          <div class="marquee-stars">★★★★★</div>
+          <p class="marquee-text">The in-app payment is seamless — I link my card once and never think about it again. Receipts land in my email instantly. Perfect for expense reports.</p>
+          <div class="marquee-head">
+            <img src="https://randomuser.me/api/portraits/men/12.jpg" alt="Karim L." class="marquee-avatar">
+            <div>
+              <div class="marquee-name">Karim L.</div>
+              <div class="marquee-role">Finance Manager</div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /marquee-track -->
+    </div><!-- /marquee-row-1 -->
+
+
+    <!-- ROW 2: scrolls RIGHT (opposite) -->
+    <div class="marquee-row-2">
+      <div class="marquee-track" id="marquee-track-2">
+
+        <!-- Card A -->
+        <div class="marquee-card">
+          <div class="marquee-stars">★★★★★</div>
+          <p class="marquee-text">Late night rides used to stress me out, but now I share my trip with family in one tap. The safety features alone are worth downloading this app for.</p>
+          <div class="marquee-head">
+            <img src="https://randomuser.me/api/portraits/women/29.jpg" alt="Lena M." class="marquee-avatar">
+            <div>
+              <div class="marquee-name">Lena M.</div>
+              <div class="marquee-role">Night Shift Nurse</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card B -->
+        <div class="marquee-card">
+          <div class="marquee-stars">★★★★★</div>
+          <p class="marquee-text">I tried four different apps before this one. The interface is simply cleaner, and I've never had a driver cancel on me. Reliability is everything when you're running late.</p>
+          <div class="marquee-head">
+            <img src="https://randomuser.me/api/portraits/men/73.jpg" alt="Tarek W." class="marquee-avatar">
+            <div>
+              <div class="marquee-name">Tarek W.</div>
+              <div class="marquee-role">Startup Founder</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card C -->
+        <div class="marquee-card">
+          <div class="marquee-stars">★★★★☆</div>
+          <p class="marquee-text">My team books rides through the corporate account and the dashboard makes billing so easy. We've cut our transport admin time in half since switching over.</p>
+          <div class="marquee-head">
+            <img src="https://randomuser.me/api/portraits/women/54.jpg" alt="Hana J." class="marquee-avatar">
+            <div>
+              <div class="marquee-name">Hana J.</div>
+              <div class="marquee-role">Operations Lead</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card D -->
+        <div class="marquee-card">
+          <div class="marquee-stars">★★★★★</div>
+          <p class="marquee-text">The scheduled rides feature is a game changer. I set my airport pickup the night before and the driver is always there. No morning panic, ever again.</p>
+          <div class="marquee-head">
+            <img src="https://randomuser.me/api/portraits/men/41.jpg" alt="Youssef A." class="marquee-avatar">
+            <div>
+              <div class="marquee-name">Youssef A.</div>
+              <div class="marquee-role">Frequent Flyer</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card E -->
+        <div class="marquee-card">
+          <div class="marquee-stars">★★★★★</div>
+          <p class="marquee-text">As a new driver, the onboarding was incredibly smooth. Approved in 48 hours, started earning the same week. The weekly payouts hit right on time, every time.</p>
+          <div class="marquee-head">
+            <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="Rami H." class="marquee-avatar">
+            <div>
+              <div class="marquee-name">Rami H.</div>
+              <div class="marquee-role">Driver · 8 months</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card F -->
+        <div class="marquee-card">
+          <div class="marquee-stars">★★★★★</div>
+          <p class="marquee-text">Rating my ride is quick and the feedback actually goes somewhere — the quality has been consistently excellent. You can tell the drivers care about their scores.</p>
+          <div class="marquee-head">
+            <img src="https://randomuser.me/api/portraits/women/82.jpg" alt="Dina F." class="marquee-avatar">
+            <div>
+              <div class="marquee-name">Dina F.</div>
+              <div class="marquee-role">Verified Rider</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Duplicates for seamless loop -->
+        <div class="marquee-card">
+          <div class="marquee-stars">★★★★★</div>
+          <p class="marquee-text">Late night rides used to stress me out, but now I share my trip with family in one tap. The safety features alone are worth downloading this app for.</p>
+          <div class="marquee-head">
+            <img src="https://randomuser.me/api/portraits/women/29.jpg" alt="Lena M." class="marquee-avatar">
+            <div>
+              <div class="marquee-name">Lena M.</div>
+              <div class="marquee-role">Night Shift Nurse</div>
+            </div>
+          </div>
+        </div>
+        <div class="marquee-card">
+          <div class="marquee-stars">★★★★★</div>
+          <p class="marquee-text">I tried four different apps before this one. The interface is simply cleaner, and I've never had a driver cancel on me. Reliability is everything when you're running late.</p>
+          <div class="marquee-head">
+            <img src="https://randomuser.me/api/portraits/men/73.jpg" alt="Tarek W." class="marquee-avatar">
+            <div>
+              <div class="marquee-name">Tarek W.</div>
+              <div class="marquee-role">Startup Founder</div>
+            </div>
+          </div>
+        </div>
+        <div class="marquee-card">
+          <div class="marquee-stars">★★★★☆</div>
+          <p class="marquee-text">My team books rides through the corporate account and the dashboard makes billing so easy. We've cut our transport admin time in half since switching over.</p>
+          <div class="marquee-head">
+            <img src="https://randomuser.me/api/portraits/women/54.jpg" alt="Hana J." class="marquee-avatar">
+            <div>
+              <div class="marquee-name">Hana J.</div>
+              <div class="marquee-role">Operations Lead</div>
+            </div>
+          </div>
+        </div>
+        <div class="marquee-card">
+          <div class="marquee-stars">★★★★★</div>
+          <p class="marquee-text">The scheduled rides feature is a game changer. I set my airport pickup the night before and the driver is always there. No morning panic, ever again.</p>
+          <div class="marquee-head">
+            <img src="https://randomuser.me/api/portraits/men/41.jpg" alt="Youssef A." class="marquee-avatar">
+            <div>
+              <div class="marquee-name">Youssef A.</div>
+              <div class="marquee-role">Frequent Flyer</div>
+            </div>
+          </div>
+        </div>
+        <div class="marquee-card">
+          <div class="marquee-stars">★★★★★</div>
+          <p class="marquee-text">As a new driver, the onboarding was incredibly smooth. Approved in 48 hours, started earning the same week. The weekly payouts hit right on time, every time.</p>
+          <div class="marquee-head">
+            <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="Rami H." class="marquee-avatar">
+            <div>
+              <div class="marquee-name">Rami H.</div>
+              <div class="marquee-role">Driver · 8 months</div>
+            </div>
+          </div>
+        </div>
+        <div class="marquee-card">
+          <div class="marquee-stars">★★★★★</div>
+          <p class="marquee-text">Rating my ride is quick and the feedback actually goes somewhere — the quality has been consistently excellent. You can tell the drivers care about their scores.</p>
+          <div class="marquee-head">
+            <img src="https://randomuser.me/api/portraits/women/82.jpg" alt="Dina F." class="marquee-avatar">
+            <div>
+              <div class="marquee-name">Dina F.</div>
+              <div class="marquee-role">Verified Rider</div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /marquee-track -->
+    </div><!-- /marquee-row-2 -->
+
+  </div><!-- /marquee-wrapper -->
+</section>
+
+<!-- ===================== SAFETY SECTION ===================== -->
+<section class="safety-section" id="safety">
+  <div class="container position-relative">
+
+    <!-- Top row: heading + arrow -->
+    <div class="row align-items-start mb-5">
+      <div class="col-lg-7 reveal-left">
+        <h2 class="safety-title">Your Safety Comes First
+          <img
+          src="images/title_shape2.svg"
+          alt=""
+          class="steps-heading-underline"
+          aria-hidden="true"/>
+        </h2>
+        <p class="safety-desc mt-4">
+          We're committed to providing a secure and reliable experience for every ride
+          through advanced safety features, verified drivers, and dedicated support.
+        </p>
+      </div>
+      <div class="col-lg-5 d-flex justify-content-lg-end justify-content-start align-items-start pt-2">
+        <a href="#" class="safety-arrow-btn" aria-label="Learn more about safety">
+          <i class="bi bi-arrow-up-right"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Bottom row: truck left + cards right -->
+    <div class="row align-items-center g-4">
+
+      <!-- Truck image -->
+      <div class="safety-truck-wrap">
+        <img
+          src="images/safety_img.png"
+          alt="Safety truck"
+          class="safety-truck-img"
+        />
+      </div>
+      <div class="col-lg-6 reveal-left">
+        
+      </div>
+
+      <!-- 2×2 cards grid -->
+      <div class="col-lg-6 pb-5">
+        <div class="safety-cards-grid">
+
+          <!-- Card 1: Verified Drivers (active/highlighted) -->
+          <div class="safety-card active reveal reveal-d1">
+            <div class="safety-card-icon">
+              <img src="images/safety_icon_1.svg" alt="Verified Drivers icon" />
+            </div>
+            <h3 class="safety-card-title">Verified Drivers</h3>
+            <p class="safety-card-text">Every driver undergoes a thorough verification process</p>
+          </div>
+
+          <!-- Card 2: Live Trip Tracking -->
+          <div class="safety-card reveal reveal-d2">
+            <div class="safety-card-icon">
+              <img src="images/safety_icon_2.svg" alt="Live Trip Tracking icon" />
+            </div>
+            <h3 class="safety-card-title">Live Trip Tracking</h3>
+            <p class="safety-card-text">Monitor your trip in real time and share your journey</p>
+          </div>
+
+          <!-- Card 3: Secure Payments -->
+          <div class="safety-card reveal reveal-d3">
+            <div class="safety-card-icon">
+              <img src="images/safety_icon_3.svg" alt="Secure Payments icon" />
+            </div>
+            <h3 class="safety-card-title">Secure Payments</h3>
+            <p class="safety-card-text">All transactions are encrypted and processed securely</p>
+          </div>
+
+          <!-- Card 4: Trip Records -->
+          <div class="safety-card reveal reveal-d4">
+            <div class="safety-card-icon">
+              <img src="images/safety_icon_4.svg" alt="Trip Records icon" />
+            </div>
+            <h3 class="safety-card-title">Trip Records</h3>
+            <p class="safety-card-text">Keep a complete history of your rides</p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== DOWNLOAD CTA SECTION ===================== -->
+<section class="download-section" id="download">
+
+  <img src="images/download_bg.png" alt="" class="download-bg" aria-hidden="true" />
+
+  <!-- phone mockups (positioned absolute, right side) -->
+  <div class="download-phones" aria-hidden="true">
+    <!-- back phone (Mobile2 — History screen) -->
+    <img
+      src="images/Mobile2.png"
+      alt=""
+      class="download-phone-back"
+    />
+    <!-- front phone (Mobile — Ride offers screen) -->
+    <img
+      src="images/Mobile.png"
+      alt=""
+      class="download-phone-front"
+    />
+  </div>
+
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-6 col-md-8 reveal-left">
+
+        <h2 class="download-title">
+          Start Your Journey<br>with Confidence
+        </h2>
+
+        <p class="download-desc">
+          Whether you're booking a ride or driving to earn, our platform
+          makes every trip safer, faster, and more convenient.
+        </p>
+
+        <!-- Store buttons -->
+        <div class="download-btns">
+          <a href="#" class="download-store-btn" aria-label="Download on the App Store">
+            <img src="images/download_btn.png" alt="Download on the App Store" />
+          </a>
+          <a href="#" class="download-store-btn" aria-label="Get it on Google Play">
+            <img src="images/download_btn_2.png" alt="Get it on Google Play" />
+          </a>
+        </div>
+
+        <!-- Rating -->
+        <div class="download-rating">
+          <span class="download-stars" aria-label="4.9 stars">★★★★★</span>
+          <span class="download-rating-text">4.9 out of 5 stars from 10,000+ reviews</span>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ===================== CONTACT SECTION ===================== -->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div class="row align-items-center g-5">
+
+      <!-- Left: heading + info -->
+      <div class="col-lg-5 reveal-left">
+        <h2 class="contact-title">Get in Touch</h2>
+        <p class="contact-desc">
+          Have questions or need assistance? Our support team is here
+          to help. Reach out anytime, and we'll get back to you as
+          quickly as possible.
+        </p>
+
+        <ul class="contact-info-list">
+          <li class="contact-info-item">
+            <div class="contact-info-icon">
+              <i class="bi bi-envelope-fill"></i>
+            </div>
+            <div>
+              <div class="contact-info-label">Email</div>
+              <p class="contact-info-value">support@dentacare.com</p>
+            </div>
+          </li>
+
+          <li class="contact-info-item">
+            <div class="contact-info-icon">
+              <i class="bi bi-telephone-fill"></i>
+            </div>
+            <div>
+              <div class="contact-info-label">Phone</div>
+              <p class="contact-info-value">+1 (555) 123–4567</p>
+            </div>
+          </li>
+
+          <li class="contact-info-item">
+            <div class="contact-info-icon">
+              <i class="bi bi-geo-alt-fill"></i>
+            </div>
+            <div>
+              <div class="contact-info-label">Office</div>
+              <p class="contact-info-value">123 Dental Street, Healthcare City, HC 12345</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Right: form card -->
+      <div class="col-lg-7 reveal-right">
+        <div class="contact-card">
+          <h3 class="contact-card-title">Send Us Message</h3>
+          <p class="contact-card-subtitle">We'll reply within 24 Hours</p>
+
+          <form class="contact-form" novalidate>
+            <div class="row g-3">
+
+              <div class="col-12">
+                <label class="form-label">Full Name <span class="req">*</span></label>
+                <input type="text" class="form-control" placeholder="" required />
+              </div>
+
+              <div class="col-12">
+                <label class="form-label">Email <span class="req">*</span></label>
+                <input type="email" class="form-control" placeholder="" required />
+              </div>
+
+              <div class="col-12">
+                <label class="form-label">Subject</label>
+                <input type="text" class="form-control" placeholder="" />
+              </div>
+
+              <div class="col-12">
+                <label class="form-label">Message</label>
+                <textarea class="form-control" rows="4" placeholder=""></textarea>
+              </div>
+
+              <div class="col-12">
+                <button type="submit" class="contact-submit">Send Message</button>
+              </div>
+
+            </div>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+
+  <!-- Main footer content -->
+  <div class="footer-main">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- Col 1: Brand + desc + socials -->
+      <div class="col-lg-3 col-md-6 footer-col reveal">
+        <img
+          src="images/logo.png"
+          alt="Rahala logo"
+          class="footer-logo"
+        />
+        <p class="footer-text">
+          Borem ipsum dolor sit amet, consectetur adipiscing elit.
+        </p>
+        <div class="footer-socials">
+          <a href="#" class="social-circle" aria-label="Facebook">
+            <i class="bi bi-facebook"></i>
+          </a>
+          <a href="#" class="social-circle" aria-label="Twitter / X">
+            <i class="bi bi-twitter-x"></i>
+          </a>
+          <a href="#" class="social-circle" aria-label="Instagram">
+            <i class="bi bi-instagram"></i>
+          </a>
+          <a href="#" class="social-circle" aria-label="LinkedIn">
+            <i class="bi bi-linkedin"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Col 2: Company links -->
+      <div class="col-lg-2 col-md-6 col-6 footer-col reveal reveal-d1">
+        <h6 class="footer-col-title">Company</h6>
+        <ul class="footer-nav-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Features</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 3: Support links -->
+      <div class="col-lg-2 col-md-6 col-6 footer-col reveal reveal-d2">
+        <h6 class="footer-col-title">Support</h6>
+        <ul class="footer-nav-links">
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 4: Contact info -->
+      <div class="col-lg-4 col-md-6 footer-col ms-lg-auto reveal reveal-d3">
+        <ul class="footer-contact-list">
+
+          <li class="footer-contact-item">
+            <div class="footer-contact-icon">
+              <i class="bi bi-envelope-fill"></i>
+            </div>
+            <div>
+              <div class="footer-contact-label">Email</div>
+              <p class="footer-contact-value">support@Rahala.com</p>
+            </div>
+          </li>
+
+          <li class="footer-contact-item">
+            <div class="footer-contact-icon">
+              <i class="bi bi-telephone-fill"></i>
+            </div>
+            <div>
+              <div class="footer-contact-label">Phone</div>
+              <p class="footer-contact-value">+1 (555) 123–4567</p>
+            </div>
+          </li>
+
+          <li class="footer-contact-item">
+            <div class="footer-contact-icon">
+              <i class="bi bi-geo-alt-fill"></i>
+            </div>
+            <div>
+              <div class="footer-contact-label">Office</div>
+              <p class="footer-contact-value">Norem ipsum dolor sit am...</p>
+            </div>
+          </li>
+
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</div>
+  <!-- Divider -->
+  <hr class="footer-divider" />
+
+  <!-- Bottom bar -->
+  <div class="container">
+    <div class="footer-bottom">
+      <span class="footer-copy">Development By</span>
+      <img
+        src="images/tqnia_img.png"
+        alt="TQNIA"
+        class="footer-tqnia-logo"
+      />
+      <span class="footer-copy">All Right Reseved</span>
+    </div>
+  </div>
+
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
